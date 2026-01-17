@@ -1,0 +1,32 @@
+[
+  {
+    "priority": "P1",
+    "flood_percentage": 85,
+    "bounds": {
+      "north": 13.0627,
+      "south": 13.0427,
+      "east": 80.2807,
+      "west": 80.2607
+    }
+  },
+  {
+    "priority": "P2",
+    "flood_percentage": 65,
+    "bounds": {
+      "north": 13.1027,
+      "south": 13.0827,
+      "east": 80.2707,
+      "west": 80.2507
+    }
+  },
+  {
+    "priority": "P3",
+    "flood_percentage": 45,
+    "bounds": {
+      "north": 13.0327,
+      "south": 13.0127,
+      "east": 80.2507,
+      "west": 80.2307
+    }
+  }
+]

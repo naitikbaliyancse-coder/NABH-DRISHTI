@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+  <title>NABH-DRISHTI | Chennai Flood Monitoring</title>
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="top-bar">
+    <h2>NABH-DRISHTI</h2>
+    <span>Chennai Flood Monitoring</span>
+    <div class="header-controls">
+      <button id="fullscreenBtn" title="Toggle Fullscreen">⛶ Fullscreen</button>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="container">
+
+    <!-- Map -->
+    <div id="map"></div>
+
+    <!-- Right Info Panel -->
+    <div class="side-panel">
+      <h3>Live Data</h3>
+
+      <div class="stat high">
+        <span>High Priority</span>
+        <strong id="highCount">3</strong>
+      </div>
+
+      <div class="stat medium">
+        <span>Medium Priority</span>
+        <strong id="mediumCount">5</strong>
+      </div>
+
+      <div class="stat low">
+        <span>Low Priority</span>
+        <strong id="lowCount">4</strong>
+      </div>
+
+      <div class="stat avg">
+        <span>Avg Flood %</span>
+        <strong id="avgFlood">47%</strong>
+      </div>
+
+      <div class="grid-options">
+        <h4>Grid Controls</h4>
+        <label class="grid-toggle-label">
+          <input type="checkbox" id="toggleGrid" checked />
+          <span>Show Grid Overlay</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Fullscreen Control Panel -->
+    <div class="fullscreen-panel" id="fullscreenPanel">
+      <button id="exitFullscreenBtn" title="Exit Fullscreen">✕ Exit Fullscreen</button>
+      <div style="border-top: 1px solid rgba(255,255,255,0.2); padding-top: 10px; margin-top: 10px;">
+        <label class="grid-toggle-label">
+          <input type="checkbox" id="toggleGridFullscreen" checked />
+          <span>Show Grid Overlay</span>
+        </label>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Map Legend -->
+  <div id="map-legend">
+    <h4>Legend</h4>
+    <div><span class="legend-box high"></span>P1 – High Priority</div>
+    <div><span class="legend-box medium"></span>P2 – Medium Priority</div>
+    <div><span class="legend-box low"></span>P3 – Low Priority</div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Your JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
