@@ -2,6 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 import json
 from pathlib import Path
+import uvicorn
 
 app = FastAPI()
 
@@ -17,5 +18,8 @@ DATA_PATH = Path(__file__).parent / "gridData.json"
 
 @app.get("/api/grids")
 def get_grids():
-    with open(DATA_PATH, "r") as f:
+    with open(DATA_PATH) as f:
         return json.load(f)
+
+if __name__ == "__main__":
+    uvicorn.run(app, host="127.0.0.1", port=8000)
